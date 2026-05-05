@@ -2,7 +2,7 @@ FROM bellsoft/liberica-openjdk-alpine
 
 WORKDIR /app
 
-COPY Hello.py
+COPY Hello.java .
 
 RUN javac Hello.java
 
